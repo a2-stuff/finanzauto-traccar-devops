@@ -1,6 +1,6 @@
 # Imagen propia para construir y escanear en CI, y promover la misma
 # etiqueta (SHA del commit) de Dev a Prod. Parte de Traccar 6.17.0.
-FROM traccar/traccar:6.17.0-debian
+FROM traccar/traccar:6.18.0-debian
 
 USER root
 RUN apt-get update \
